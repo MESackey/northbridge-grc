@@ -1,0 +1,76 @@
+{
+  "name": "Northbridge Health - detection coverage (Day 22)",
+  "versions": {
+    "attack": "20",
+    "navigator": "5.0.0",
+    "layer": "4.5"
+  },
+  "domain": "enterprise-attack",
+  "description": "Five techniques mapped to Northbridge risks. Score 1 = detection designed, not deployed. Checked against ATT&CK v20.1 on 28 Nov 2026.",
+  "sorting": 0,
+  "layout": {
+    "layout": "side",
+    "aggregateFunction": "average",
+    "showID": true,
+    "showName": true,
+    "showAggregateScores": false,
+    "countUnscored": false,
+    "expandedSubtechniques": "annotated"
+  },
+  "hideDisabled": false,
+  "techniques": [
+    {
+      "techniqueID": "T1078.004",
+      "score": 1,
+      "color": "#f2c94c",
+      "comment": "R-016, R-002. Rule: ConsoleLogin without MFA or by Root. Designed, not deployed.",
+      "enabled": true,
+      "showSubtechniques": true
+    },
+    {
+      "techniqueID": "T1530",
+      "score": 1,
+      "color": "#f2c94c",
+      "comment": "R-001, R-014. Rule: Block Public Access removed, bucket policy or ACL changed. No S3 data events yet.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1566",
+      "score": 0,
+      "color": "#eb5757",
+      "comment": "R-002, R-005. No detection: no email logs, no phishing simulations.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1190",
+      "score": 0,
+      "color": "#eb5757",
+      "comment": "R-008. No detection: no WAF or load balancer logs, no dependency scanning.",
+      "enabled": true
+    },
+    {
+      "techniqueID": "T1685.002",
+      "score": 1,
+      "color": "#f2c94c",
+      "comment": "R-018, R-014. Rule: StopLogging, DeleteTrail, UpdateTrail, PutEventSelectors. Formerly T1562.008.",
+      "enabled": true,
+      "showSubtechniques": true
+    }
+  ],
+  "gradient": {
+    "colors": ["#eb5757", "#f2c94c", "#6fcf97"],
+    "minValue": 0,
+    "maxValue": 2
+  },
+  "legendItems": [
+    { "label": "No detection", "color": "#eb5757" },
+    { "label": "Detection designed, not deployed", "color": "#f2c94c" },
+    { "label": "Detection deployed", "color": "#6fcf97" }
+  ],
+  "metadata": [],
+  "links": [],
+  "showTacticRowBackground": false,
+  "tacticRowBackground": "#dddddd",
+  "selectTechniquesAcrossTactics": true,
+  "selectSubtechniquesWithParent": false
+}
